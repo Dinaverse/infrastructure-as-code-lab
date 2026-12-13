@@ -98,3 +98,7 @@ infrastructure-as-code-lab/
 ---
 
 *Infrastructure defined as code — reproducible, auditable, recoverable.*
+
+## License
+
+See [LICENSING.md](LICENSING.md) for the exact scope.
