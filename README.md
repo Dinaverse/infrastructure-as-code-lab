@@ -42,8 +42,8 @@ infrastructure-as-code-lab/
 
 | Repository | Purpose |
 |------------|---------|
-| [`sovereign-ai-infrastructure`](https://github.com/Dinaverse/sovereign-ai-infrastructure) | Architecture documentation & node specifications |
-| [`local-ai-sovereign-stack`](https://github.com/Dinaverse/local-ai-sovereign-stack) | Docker Compose definitions for AI stack |
+| [`sovereign-ai-infrastructure`](https://github.com/Dinaverse/homelab-architecture-docs) | Architecture documentation & node specifications |
+| [`local-ai-sovereign-stack`](https://github.com/Dinaverse/self-hosted-ai-stack) | Docker Compose definitions for AI stack |
 | [`proxmox-homelab-setup`](https://github.com/Dinaverse/proxmox-homelab-setup) | Hypervisor setup & LXC containerization |
 
 ---
@@ -91,9 +91,9 @@ infrastructure-as-code-lab/
 
 ## 📚 Additional Resources
 
-- [Node Recovery Procedures](../sovereign-ai-infrastructure/recovery-procedures) — Disaster recovery runbooks
-- [Docker Hosting Guide](../sovereign-ai-infrastructure/docker-compose/) — Container deployment details
-- [Orchestration SOPs](../sovereign-ai-infrastructure/orchestration/) — Operational procedures
+- [Node Recovery Procedures](https://github.com/Dinaverse/lab-troubleshooting) — Disaster recovery runbooks
+- [Docker Hosting Guide](https://github.com/Dinaverse/sovereign-docker-hosting) — Container deployment details
+- [Orchestration SOPs](https://github.com/Dinaverse/sovereign-lab-orchestration) — Operational procedures
 
 ---
 
